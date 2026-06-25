@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "agents": [
+    {
+      "id": "academic",
+      "name": "学术研究智能体",
+      "nameEn": "Academic Research",
+      "description": "学术研究、论文写作、科学计算相关技能",
+      "icon": "📚",
+      "color": "#6366f1",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "dev-methodology",
+      "name": "开发方法论智能体",
+      "nameEn": "Development Methodology",
+      "description": "软件开发流程、测试驱动开发、调试方法论相关技能",
+      "icon": "🔧",
+      "color": "#10b981",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "code-quality",
+      "name": "代码质量智能体",
+      "nameEn": "Code Quality",
+      "description": "代码审查、质量保证、最佳实践相关技能",
+      "icon": "✅",
+      "color": "#f59e0b",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "architecture",
+      "name": "架构文档智能体",
+      "nameEn": "Architecture Documentation",
+      "description": "代码可视化、架构文档、图表生成相关技能",
+      "icon": "📐",
+      "color": "#06b6d4",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "context-optimizer",
+      "name": "上下文优化智能体",
+      "nameEn": "Context Optimizer",
+      "description": "上下文管理、Token优化、性能监控相关技能",
+      "icon": "⚡",
+      "color": "#8b5cf6",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "browser-automation",
+      "name": "浏览器自动化智能体",
+      "nameEn": "Browser Automation",
+      "description": "Web自动化、浏览器测试、UI验证相关技能",
+      "icon": "🌐",
+      "color": "#f43f5e",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "document-processing",
+      "name": "文档处理智能体",
+      "nameEn": "Document Processing",
+      "description": "PDF、Excel等文档格式处理相关技能",
+      "icon": "📄",
+      "color": "#ec4899",
+      "skills": [],
+      "enabled": true
+    },
+    {
+      "id": "system-admin",
+      "name": "系统管理智能体",
+      "nameEn": "System Administration",
+      "description": "系统配置、任务调度、工作流管理相关技能",
+      "icon": "⚙️",
+      "color": "#64748b",
+      "skills": [],
+      "enabled": true
+    }
+  ],
+  "skills": {},
+  "customAgents": [],
+  "lastScan": "2026-06-17T00:00:00.000Z",
+  "scanPaths": [
+    "C:/Users/ZEQ12/.claude/plugins/"
+  ]
+}
